@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clínica Dr. Ulisses em Exu - PE · Seis especialidades</title>
+<meta name="description" content="Clínica em Exu - PE com psiquiatria, clínica geral, psicologia, cardiologia, ginecologia e ultrassom no mesmo endereço. Agende pelo WhatsApp (87) 9 9662-5961.">
+<meta property="og:title" content="Clínica Dr. Ulisses · Seis especialidades em Exu - PE">
+<meta property="og:description" content="Psiquiatria, clínica geral, psicologia, cardiologia, ginecologia e ultrassom no centro de Exu. Agende pelo WhatsApp.">
+<meta property="og:image" content="https://paulobraga91.github.io/pb5-lps/dr-ulisses/img/ulisses.jpg">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --verde:#0e4a40;--verde-esc:#0a2f29;--verde-med:#13594d;
+  --menta:#e5f1ec;--menta-2:#cfe7de;--claro:#f6f8f7;
+  --ouro:#c9a45c;--ouro-claro:#e7cf98;
+  --texto:#13211e;--suave:#52605c;--borda:rgba(14,74,64,.10);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Geist',system-ui,sans-serif;font-size:17px;line-height:1.6;color:var(--texto);background:#fff;-webkit-font-smoothing:antialiased;overflow-x:hidden;font-variant-numeric:lining-nums}
+h1,h2,h3{line-height:1.08;letter-spacing:-.025em;font-weight:700}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1140px,90vw);margin:0 auto}
+section{padding:clamp(64px,9vw,112px) 0}
+h2{font-size:clamp(1.9rem,3.5vw,2.8rem)}
+.olho{display:inline-flex;align-items:center;gap:8px;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--verde)}
+.sub{color:var(--suave);margin-top:14px;max-width:34em}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:14px;font-weight:600;font-size:1rem;transition:transform .2s ease,background .2s ease,box-shadow .2s ease;border:1.5px solid transparent;white-space:nowrap;cursor:pointer}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-verde{background:var(--verde);color:#fff;box-shadow:0 14px 28px -16px rgba(14,74,64,.9)}
+.btn-verde:hover{background:var(--verde-med);transform:translateY(-2px)}
+.btn-branco{background:#fff;color:var(--verde);border-color:var(--borda)}
+.btn-branco:hover{border-color:var(--verde);transform:translateY(-2px)}
+.btn-ouro{background:var(--ouro);color:var(--verde-esc)}
+.btn-ouro:hover{background:var(--ouro-claro);transform:translateY(-2px)}
+.btn-pq{min-height:44px;padding:0 16px;font-size:.9rem;border-radius:11px}
+.btn-pq svg{width:17px;height:17px}
+
+/* topo */
+header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--borda)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;height:72px}
+.marca{display:flex;align-items:center;gap:11px;font-weight:700;font-size:1.12rem;letter-spacing:-.02em;color:var(--verde-esc)}
+.marca .selo{width:48px;height:48px;border-radius:50%;object-fit:cover;flex:none;box-shadow:0 1px 4px rgba(0,0,0,.12)}
+.marca small{display:block;font-size:.74rem;font-weight:500;color:var(--suave);letter-spacing:0}
+.menu{display:flex;gap:28px;font-size:.94rem;font-weight:500;color:var(--suave)}
+.menu a:hover{color:var(--verde)}
+@media(max-width:960px){.menu{display:none}}
+@media(max-width:520px){.nav{height:64px}.marca small{display:none}.nav .btn{padding:0 14px}}
+
+/* primeira tela */
+.hero{background:linear-gradient(180deg,var(--menta) 0%,#fff 100%);padding:clamp(40px,6vw,80px) 0 clamp(56px,7vw,96px)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--menta-2);color:var(--verde);font-size:.78rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:8px 14px;border-radius:999px}
+.pill svg{width:15px;height:15px}
+.hero h1{font-size:clamp(2.4rem,4.4vw,3.5rem);margin-top:20px;color:var(--verde-esc);text-wrap:balance}
+.hero h1 em{font-style:normal;color:var(--verde-med);background:linear-gradient(transparent 62%,var(--ouro-claro) 62%)}
+.hero .apoio{font-size:1.12rem;color:var(--suave);margin-top:20px;max-width:31em}
+.checks{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.checks span{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--borda);border-radius:999px;padding:7px 14px;font-size:.88rem;font-weight:500}
+.checks svg{width:15px;height:15px;stroke:var(--verde);fill:none;stroke-width:2.4}
+.hero .acoes{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.mosaico{position:relative;background:#fff;border-radius:28px;padding:16px;box-shadow:0 40px 80px -48px rgba(10,47,41,.55);border:1px solid var(--borda)}
+.mosaico .grade{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:10px}
+.mosaico figure{border-radius:16px;overflow:hidden;background:var(--menta);display:flex;flex-direction:column;margin:0}
+.mosaico figure:first-child{grid-row:span 2}
+.mosaico img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;object-position:center 18%}
+.mosaico figure:first-child img{flex:1;min-height:0;aspect-ratio:auto;height:100%}
+.mosaico figcaption{background:var(--menta);padding:7px 10px 8px;font-size:.76rem;font-weight:600;line-height:1.25;color:var(--verde-esc)}
+.mosaico figcaption span{display:block;font-weight:500;color:var(--suave);font-size:.7rem}
+@media(max-width:520px){.mosaico figcaption{font-size:.64rem;padding:5px 6px 6px}.mosaico figcaption span{font-size:.58rem}}
+.mosaico .flutua{position:static;margin-top:14px;box-shadow:none}
+.flutua{position:absolute;left:-26px;bottom:-26px;display:flex;align-items:center;gap:12px;background:#fff;border-radius:18px;padding:14px 18px;box-shadow:0 24px 48px -24px rgba(10,47,41,.5);border:1px solid var(--borda)}
+.flutua .num{width:46px;height:46px;border-radius:13px;background:var(--verde);color:var(--ouro-claro);display:grid;place-items:center;font-weight:700;font-size:1.2rem}
+.flutua b{display:block;font-size:.95rem}
+.flutua small{color:var(--suave);font-size:.8rem}
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:44px}
+  .mosaico{max-width:520px}
+  .flutua{left:12px;bottom:-22px}
+  .hero .acoes .btn-branco{display:none}
+}
+@media(max-width:520px){.hero h1{font-size:2.3rem}.hero .apoio{font-size:1.02rem}.hero .acoes .btn{width:100%}.checks{gap:8px}.checks span{font-size:.8rem;padding:6px 11px}}
+
+/* faixa agendar agora */
+.agora{background:var(--verde);color:#fff;padding:18px 0}
+.agora .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.agora p{font-weight:600}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chips a{display:inline-flex;align-items:center;gap:7px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:8px 14px;font-size:.88rem;font-weight:500;transition:background .2s}
+.chips a:hover{background:var(--ouro);color:var(--verde-esc);border-color:var(--ouro)}
+.chips svg{width:14px;height:14px;fill:currentColor}
+@media(max-width:700px){.agora .wrap{justify-content:center;text-align:center}.chips{justify-content:center}}
+
+/* especialidades (bento) */
+.esp{background:var(--claro)}
+.bento{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px}
+.card{background:#fff;border-radius:22px;padding:28px;border:1px solid var(--borda);display:flex;flex-direction:column;gap:12px}
+.card .ic{width:46px;height:46px;border-radius:13px;background:var(--menta);display:grid;place-items:center}
+.card .ic svg{width:23px;height:23px;stroke:var(--verde);fill:none;stroke-width:1.8}
+.card h3{font-size:1.35rem}
+.card .reg{font-size:.85rem;color:var(--verde-med);font-weight:600}
+.card p{color:var(--suave);font-size:.98rem}
+.card .btn{margin-top:auto;align-self:flex-start}
+.card.grande{grid-row:span 2;background:var(--verde-esc);color:#fff;padding:0;overflow:hidden;border:0}
+.card.grande .foto{height:300px;position:relative}
+.card.grande .foto img{width:100%;height:100%;object-fit:cover;object-position:center 22%}
+.card.grande .foto::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,var(--verde-esc) 100%)}
+.card.grande .txt{padding:6px 28px 28px;display:flex;flex-direction:column;gap:12px;flex:1}
+.card.grande .tag{align-self:flex-start;background:var(--ouro);color:var(--verde-esc);font-size:.74rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:5px 11px;border-radius:999px}
+.card.grande .reg{color:var(--ouro-claro)}
+.card.grande p{color:rgba(255,255,255,.78)}
+.card.grande ul{list-style:none;display:grid;gap:7px;font-size:.95rem;color:rgba(255,255,255,.88)}
+.card.grande li{display:flex;gap:9px}
+.card.grande li::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--ouro);margin-top:.6em}
+.card.dupla{grid-column:span 2;flex-direction:row;align-items:center;gap:26px}
+.card.dupla .mini{flex:none;width:150px;height:150px;border-radius:18px;overflow:hidden;background:var(--menta)}
+.card.dupla .mini img{width:100%;height:100%;object-fit:cover;object-position:center 20%}
+.card.dupla .txt{display:flex;flex-direction:column;gap:10px}
+.card.recep{background:var(--menta);border-color:var(--menta-2)}
+.card .foto-q{width:150px;height:150px;border-radius:18px;overflow:hidden;background:var(--menta);flex:none}
+.card .foto-q img{width:100%;height:100%;object-fit:cover;object-position:center 20%}
+.mini-pq{display:flex;align-items:center;gap:12px}
+.mini-pq img{width:52px;height:52px;border-radius:50%;object-fit:cover;object-position:center 20%;border:2px solid var(--menta-2)}
+@media(max-width:960px){.bento{grid-template-columns:1fr 1fr}.card.grande{grid-row:auto;grid-column:span 2}.card.grande .foto{height:340px}}
+@media(max-width:640px){.bento{grid-template-columns:1fr}.card.grande,.card.dupla{grid-column:auto}.card.dupla{flex-direction:column;align-items:flex-start}.card.dupla .mini{width:150px;height:150px}.card.grande .foto{height:300px}}
+
+/* quando procurar */
+.procura-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:start}
+.sinais{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.sinal{border:1px solid var(--borda);border-radius:18px;padding:22px;background:#fff}
+.sinal svg{width:26px;height:26px;stroke:var(--verde);fill:none;stroke-width:1.7}
+.sinal h3{font-size:1.08rem;margin:12px 0 6px}
+.sinal p{font-size:.95rem;color:var(--suave)}
+.aviso{margin-top:18px;font-size:.86rem;color:var(--suave)}
+@media(max-width:900px){.procura-grid{grid-template-columns:1fr;gap:36px}}
+@media(max-width:520px){.sinais{grid-template-columns:1fr}}
+
+/* confiança */
+.numeros{background:var(--menta)}
+.num-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.n{background:#fff;border-radius:20px;padding:26px;border:1px solid var(--menta-2)}
+.n b{display:block;font-size:2.3rem;font-weight:700;letter-spacing:-.03em;color:var(--verde)}
+.n span{color:var(--suave);font-size:.95rem}
+.regs{margin-top:22px;display:flex;flex-wrap:wrap;gap:10px 22px;font-size:.9rem;color:var(--suave)}
+.regs b{color:var(--texto);font-weight:600}
+@media(max-width:860px){.num-grid{grid-template-columns:1fr 1fr}}
+
+/* como funciona */
+.como{background:var(--verde);color:#fff}
+.como h2{color:#fff}
+.como .sub{color:rgba(255,255,255,.75)}
+.passos{display:grid;grid-template-columns:repeat(3,1fr);margin-top:44px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:22px;overflow:hidden}
+.passo{padding:30px 28px}
+.passo+.passo{border-left:1px solid rgba(255,255,255,.14)}
+.passo .ic{width:42px;height:42px;border-radius:12px;background:rgba(201,164,92,.18);display:grid;place-items:center}
+.passo svg{width:21px;height:21px;stroke:var(--ouro-claro);fill:none;stroke-width:1.8}
+.passo h3{font-size:1.2rem;margin:16px 0 8px}
+.passo p{color:rgba(255,255,255,.75);font-size:.97rem}
+@media(max-width:860px){.passos{grid-template-columns:1fr}.passo+.passo{border-left:0;border-top:1px solid rgba(255,255,255,.14)}}
+
+/* dúvidas */
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
+details{border-bottom:1px solid var(--borda);padding:20px 0}
+details:first-child{border-top:1px solid var(--borda)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;font-weight:600;font-size:1.06rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.4rem;line-height:1;color:var(--verde)}
+details[open] summary::after{content:"–"}
+details p{color:var(--suave);margin-top:10px;max-width:40em}
+@media(max-width:860px){.faq-grid{grid-template-columns:1fr;gap:30px}}
+
+/* onde */
+.onde{background:var(--claro)}
+.onde-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:stretch}
+.info-card{background:#fff;border-radius:24px;padding:clamp(28px,4vw,44px);border:1px solid var(--borda)}
+.infos{list-style:none;display:grid;gap:22px;margin-top:28px}
+.infos li{display:grid;grid-template-columns:44px 1fr;gap:14px}
+.infos .ic{width:44px;height:44px;border-radius:12px;background:var(--menta);display:grid;place-items:center}
+.infos svg{width:20px;height:20px;stroke:var(--verde);fill:none;stroke-width:1.8}
+.infos b{display:block;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--verde-med)}
+.caixa{background:var(--verde-esc);color:#fff;border-radius:24px;padding:clamp(28px,4vw,44px);display:flex;flex-direction:column;justify-content:center}
+.caixa h3{font-size:1.7rem}
+.caixa p{color:rgba(255,255,255,.75);margin:12px 0 24px}
+.caixa .btn{width:100%;margin-top:10px}
+.btn-linha-claro{border-color:rgba(255,255,255,.35);color:#fff}
+.btn-linha-claro:hover{background:rgba(255,255,255,.08)}
+@media(max-width:900px){.onde-grid{grid-template-columns:1fr}}
+
+/* final */
+.final{text-align:center}
+.final .box{background:linear-gradient(135deg,var(--verde) 0%,var(--verde-esc) 100%);color:#fff;border-radius:28px;padding:clamp(44px,6vw,72px) 24px}
+.final h2{max-width:15em;margin:0 auto}
+.final p{color:rgba(255,255,255,.78);max-width:32em;margin:16px auto 0}
+.final .btn{margin-top:28px}
+
+footer{border-top:1px solid var(--borda);padding:40px 0 30px;font-size:.92rem;color:var(--suave)}
+.rod{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.rod a:hover{color:var(--verde)}
+.rod-aviso{margin-top:24px;font-size:.82rem}
+
+.wpp-fixo{position:fixed;right:18px;bottom:18px;z-index:50;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 12px 28px -10px rgba(37,211,102,.85);opacity:0;pointer-events:none;transform:translateY(20px);transition:.3s}
+.wpp-fixo.on{opacity:1;pointer-events:auto;transform:none}
+.wpp-fixo svg{width:30px;height:30px;fill:#fff}
+
+.js .rev{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s ease}
+.js .rev.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.js .rev{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+
+<header>
+  <div class="wrap nav">
+    <a href="#topo" class="marca"><img class="selo" src="img/logo.jpg" alt="Logo Clínica Dr. Ulisses" width="48" height="48"><span>Clínica Dr. Ulisses<small>Exu - PE</small></span></a>
+    <nav class="menu">
+      <a href="#especialidades">Especialidades</a>
+      <a href="#como">Como agendar</a>
+      <a href="#duvidas">Dúvidas</a>
+      <a href="#onde">Onde fica</a>
+    </nav>
+    <a class="btn btn-verde btn-pq" data-wa href="https://wa.me/5587996625961">Agendar</a>
+  </div>
+</header>
+
+<section class="hero" id="topo">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-6.2 7-11a7 7 0 10-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Centro de Exu - PE</span>
+      <h1>Seis especialidades no <em>mesmo endereço</em></h1>
+      <p class="apoio">Psiquiatria, clínica geral, psicologia, cardiologia, ginecologia e ultrassom sem precisar viajar. A recepção indica o profissional e marca pelo WhatsApp.</p>
+      <div class="acoes">
+        <a class="btn btn-verde" id="cta-topo" data-wa href="https://wa.me/5587996625961">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 004.79 1.22c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.03c-.25.69-1.45 1.32-2 1.36-.51.04-1.16.06-1.87-.12-.43-.11-.99-.33-1.7-.64-3-1.3-4.96-4.32-5.11-4.52-.15-.2-1.22-1.62-1.22-3.09s.77-2.19 1.040-2.49c.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.25.6.84 2.07.91 2.22.07.15.12.32.02.52-.1.2-.15.32-.3.5l-.45.52c-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.36 1.46.3.15.47.13.64-.08.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.72.81 2.01.96.3.15.5.22.57.35.07.12.07.72-.18 1.41z"/></svg>
+          Agendar pelo WhatsApp
+        </a>
+        <a class="btn btn-branco" href="#especialidades">Ver especialidades</a>
+      </div>
+      <div class="checks">
+        <span><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Equipe com CRM e CRP</span>
+        <span><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Ultrassom na clínica</span>
+        <span><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Psiquiatria também online</span>
+      </div>
+    </div>
+    <div class="mosaico rev">
+      <div class="grade">
+        <figure><img src="img/ulisses.jpg" alt="Dr. Ulisses Rodrigues, psiquiatra e clínico geral"><figcaption>Dr. Ulisses<span>Psiquiatria</span></figcaption></figure>
+        <figure><img src="img/mariana.jpg" alt="Dra. Mariana, ginecologista" style="object-position:center 12%"><figcaption>Dra. Mariana<span>Ginecologia</span></figcaption></figure>
+        <figure><img src="img/naftally.jpg" alt="Naftally Cordeiro, psicóloga"><figcaption>Naftally Cordeiro<span>Psicologia</span></figcaption></figure>
+        <figure><img src="img/paulo.jpg" alt="Cardiologista da clínica"><figcaption>Dr. Paulo Alencar<span>Cardiologia</span></figcaption></figure>
+        <figure><img src="img/francisco.jpg" alt="Dr. Francisco Macedo, radiologista"><figcaption>Dr. Francisco<span>Ultrassom</span></figcaption></figure>
+      </div>
+      <div class="flutua"><span class="num">5</span><div><b>Profissionais na equipe</b><small>Atendimento com hora marcada</small></div></div>
+    </div>
+  </div>
+</section>
+
+<div class="agora">
+  <div class="wrap">
+    <p>Agendar agora:</p>
+    <div class="chips">
+      <a data-wa="Quero agendar psiquiatria." href="https://wa.me/5587996625961"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/></svg>Psiquiatria</a>
+      <a data-wa="Quero agendar clínica geral." href="https://wa.me/5587996625961"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/></svg>Clínica geral</a>
+      <a data-wa="Quero agendar com a psicóloga." href="https://wa.me/5587996625961"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/></svg>Psicologia</a>
+      <a data-wa="Quero agendar cardiologia." href="https://wa.me/5587996625961"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/></svg>Cardiologia</a>
+      <a data-wa="Quero agendar ginecologia." href="https://wa.me/5587996625961"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/></svg>Ginecologia</a>
+      <a data-wa="Quero agendar um ultrassom." href="https://wa.me/5587996625961"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/></svg>Ultrassom</a>
+    </div>
+  </div>
+</div>
+
+<section class="esp" id="especialidades">
+  <div class="wrap">
+    <div class="rev">
+      <span class="olho">Especialidades</span>
+      <h2 style="margin-top:12px">Qual especialidade você procura?</h2>
+      <p class="sub">Toque em agendar e a mensagem já vai com a especialidade escolhida. A recepção responde com os dias livres.</p>
+    </div>
+    <div class="bento">
+      <article class="card grande rev">
+        <div class="foto"><img src="img/ulisses.jpg" alt="Dr. Ulisses Rodrigues no consultório"></div>
+        <div class="txt">
+          <span class="tag">Psiquiatria</span>
+          <h3>Saúde mental com o Dr. Ulisses Rodrigues</h3>
+          <p class="reg">CRM-PE 23480 · responsável técnico</p>
+          <ul>
+            <li>Ansiedade, depressão, insônia e esgotamento</li>
+            <li>Pacientes a partir dos 14 anos</li>
+            <li>Consulta presencial em Exu ou online</li>
+          </ul>
+          <a class="btn btn-ouro btn-pq" data-wa="Quero agendar psiquiatria." href="https://wa.me/5587996625961">Agendar psiquiatria</a>
+        </div>
+      </article>
+      <article class="card rev">
+        <div class="foto-q"><img src="img/ulisses.jpg" alt="Dr. Ulisses Rodrigues, clínico geral"></div>
+        <h3>Clínica geral</h3>
+        <p class="reg">Dr. Ulisses Rodrigues · CRM-PE 23480</p>
+        <p>Consulta de rotina, prevenção, sintomas novos e acompanhamento.</p>
+        <a class="btn btn-verde btn-pq" data-wa="Quero agendar clínica geral." href="https://wa.me/5587996625961">Agendar</a>
+      </article>
+      <article class="card rev">
+        <div class="foto-q"><img src="img/paulo.jpg" alt="Dr. Paulo Alencar, cardiologista"></div>
+        <h3>Cardiologia clínica</h3>
+        <p class="reg">Dr. Paulo Alencar · CRM 24656/PE</p>
+        <p>Consulta, eletrocardiograma, parecer cardiológico e prevenção.</p>
+        <a class="btn btn-verde btn-pq" data-wa="Quero agendar cardiologia." href="https://wa.me/5587996625961">Agendar</a>
+      </article>
+      <article class="card dupla rev">
+        <div class="mini"><img src="img/naftally.jpg" alt="Naftally Cordeiro, psicóloga"></div>
+        <div class="txt">
+          <h3>Psicologia clínica e perinatal</h3>
+          <p class="reg">Naftally Cordeiro · CRP 0230512</p>
+          <p>Acompanhamento emocional em diferentes fases da vida, inclusive na gestação e no pós-parto.</p>
+          <a class="btn btn-verde btn-pq" data-wa="Quero agendar com a psicóloga." href="https://wa.me/5587996625961">Agendar</a>
+        </div>
+      </article>
+      <article class="card rev">
+        <div class="foto-q"><img src="img/mariana.jpg" alt="Dra. Mariana, ginecologista" style="object-position:center 12%"></div>
+        <h3>Ginecologia</h3>
+        <p class="reg">Dra. Mariana</p>
+        <p>Consulta ginecológica, prevenção e cuidado com a saúde da mulher.</p>
+        <a class="btn btn-verde btn-pq" data-wa="Quero agendar ginecologia." href="https://wa.me/5587996625961">Agendar</a>
+      </article>
+      <article class="card dupla rev">
+        <div class="mini"><img src="img/francisco.jpg" alt="Dr. Francisco Macedo, radiologista"></div>
+        <div class="txt">
+          <h3>Ultrassom em geral</h3>
+          <p class="reg">Dr. Francisco Macedo · CRM 22471</p>
+          <p>Exames de ultrassom feitos na própria clínica, por médico radiologista.</p>
+          <a class="btn btn-verde btn-pq" data-wa="Quero agendar um ultrassom." href="https://wa.me/5587996625961">Agendar</a>
+        </div>
+      </article>
+      <article class="card recep rev" style="grid-column:1/-1">
+        <span class="ic" style="background:#fff"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 114 2c-.9.6-1.5 1.2-1.5 2.2M12 17h.01"/></svg></span>
+        <h3>Não sabe por onde começar?</h3>
+        <p>Conte o que está sentindo para a recepção. Ela indica a especialidade e o melhor dia.</p>
+        <a class="btn btn-branco btn-pq" data-wa="Não sei qual especialidade procurar." href="https://wa.me/5587996625961">Falar com a recepção</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap procura-grid">
+    <div class="rev">
+      <span class="olho">Quando procurar</span>
+      <h2 style="margin-top:12px">Sinais que merecem uma avaliação</h2>
+      <p class="sub">Muita gente convive meses com esses sinais achando que é só uma fase. Uma consulta ajuda a entender o que está acontecendo.</p>
+      <a class="btn btn-verde" style="margin-top:28px" data-wa href="https://wa.me/5587996625961">Falar com a recepção</a>
+    </div>
+    <div>
+      <div class="sinais">
+        <div class="sinal rev"><svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 019.5 4 8 8 0 1020 14.5z"/></svg><h3>Noites sem dormir</h3><p>Pensamentos acelerados na hora de deitar e sono que não descansa.</p></div>
+        <div class="sinal rev"><svg viewBox="0 0 24 24"><rect x="3" y="8" width="16" height="9" rx="2"/><path d="M21 11v3M6 11v3"/></svg><h3>Cansaço que não passa</h3><p>Esgotamento, irritação e falta de concentração no dia a dia.</p></div>
+        <div class="sinal rev"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8.5 15.5c1-1 2.2-1.5 3.5-1.5s2.5.5 3.5 1.5M9 10h.01M15 10h.01"/></svg><h3>Tristeza que dura</h3><p>Semanas de desânimo, vazio ou falta de vontade de fazer as coisas.</p></div>
+        <div class="sinal rev"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z"/><path d="M7 12h3l1.5-2 2 4 1.5-2h2"/></svg><h3>Coração em dia</h3><p>Check-up, eletrocardiograma e parecer antes de cirurgia.</p></div>
+      </div>
+      <p class="aviso">Em caso de emergência, procure o pronto-atendimento mais próximo ou ligue 188 (CVV).</p>
+    </div>
+  </div>
+</section>
+
+<section class="numeros">
+  <div class="wrap">
+    <div class="rev">
+      <span class="olho">Por que a clínica</span>
+      <h2 style="margin-top:12px">Mente e corpo cuidados no mesmo lugar</h2>
+    </div>
+    <div class="num-grid">
+      <div class="n rev"><b>6</b><span>especialidades no mesmo endereço</span></div>
+      <div class="n rev"><b>5</b><span>profissionais na equipe</span></div>
+      <div class="n rev"><b>14+</b><span>anos: idade mínima na psiquiatria</span></div>
+      <div class="n rev"><b>Online</b><span>consulta à distância com o Dr. Ulisses</span></div>
+    </div>
+    <div class="regs rev">
+      <span><b>Dr. Ulisses Rodrigues</b> CRM-PE 23480</span>
+      <span><b>Naftally Cordeiro</b> CRP 0230512</span>
+      <span><b>Dr. Paulo Alencar</b> CRM 24656</span>
+      <span><b>Dr. Francisco Macedo</b> CRM 22471</span>
+      <span><b>Dra. Mariana</b> Ginecologia</span>
+    </div>
+  </div>
+</section>
+
+<section class="como" id="como">
+  <div class="wrap">
+    <div class="rev">
+      <h2>Marcar é simples.</h2>
+      <p class="sub">A conversa abre com a mensagem pronta. É só enviar.</p>
+    </div>
+    <div class="passos rev">
+      <div class="passo"><span class="ic"><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 01-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1121 12z"/></svg></span><h3>Chame no WhatsApp</h3><p>Diga a especialidade ou conte o que precisa. A recepção orienta.</p></div>
+      <div class="passo"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><h3>Escolha o dia</h3><p>A recepção passa os dias livres e confirma o seu horário.</p></div>
+      <div class="passo"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 10-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><h3>Venha à clínica</h3><p>No centro de Exu. Com o Dr. Ulisses também dá para ser online.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="duvidas">
+  <div class="wrap faq-grid">
+    <div class="rev">
+      <span class="olho">Dúvidas frequentes</span>
+      <h2 style="margin-top:12px">Perguntas respondidas</h2>
+      <p class="sub">Não achou a sua? A recepção responde no WhatsApp.</p>
+    </div>
+    <div class="rev">
+      <details open><summary>Como faço para agendar?</summary><p>Pelo WhatsApp (87) 9 9662-5961. Toque em qualquer botão desta página, diga a especialidade e a recepção passa os dias livres.</p></details>
+      <details><summary>A partir de que idade a psiquiatria atende?</summary><p>A partir dos 14 anos. Os pais ou responsáveis podem acompanhar a consulta.</p></details>
+      <details><summary>Dá para fazer a consulta online?</summary><p>Sim, com o Dr. Ulisses. A recepção explica como funciona na hora de marcar.</p></details>
+      <details><summary>O ultrassom é feito na própria clínica?</summary><p>Sim. Os exames são feitos na clínica pelo Dr. Francisco Macedo, médico radiologista.</p></details>
+      <details><summary>Onde fica a clínica?</summary><p>Rua Coronel Manoel Aires, 31, Sala 03, no centro de Exu - PE.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="onde" id="onde">
+  <div class="wrap onde-grid">
+    <div class="info-card rev">
+      <span class="olho">Onde fica</span>
+      <h2 style="margin-top:12px">No centro de Exu</h2>
+      <ul class="infos">
+        <li><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 10-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div><b>Endereço</b><span>Rua Coronel Manoel Aires, 31 · Sala 03<br>Centro · Exu - PE · 56230-000</span></div></li>
+        <li><span class="ic"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg></span><div><b>Agendamento</b><span>WhatsApp (87) 9 9662-5961</span></div></li>
+        <li><span class="ic"><svg viewBox="0 0 24 24"><path d="M6 3h12v18H6z"/><path d="M10 7h4M10 11h4M10 15h2"/></svg></span><div><b>Responsável técnico</b><span>Dr. Ulisses Rodrigues · CRM-PE 23480</span></div></li>
+      </ul>
+    </div>
+    <div class="caixa rev">
+      <h3>Marque a sua consulta</h3>
+      <p>A recepção responde pelo WhatsApp e ajuda a escolher a especialidade e o melhor dia.</p>
+      <a class="btn btn-ouro" data-wa href="https://wa.me/5587996625961">Agendar pelo WhatsApp</a>
+      <a class="btn btn-linha-claro" href="https://www.google.com/maps/search/?api=1&query=Rua+Coronel+Manoel+Aires+31+Centro+Exu+PE" target="_blank" rel="noopener">Como chegar</a>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <div class="box rev">
+      <h2>Cuide da mente e do corpo sem sair de Exu</h2>
+      <p>Fale com a recepção e marque com o profissional certo para o seu caso.</p>
+      <a class="btn btn-ouro" data-wa href="https://wa.me/5587996625961">Agendar consulta</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="rod">
+      <div><span class="marca"><img class="selo" src="img/logo.jpg" alt="Logo Clínica Dr. Ulisses" width="48" height="48">Clínica Dr. Ulisses</span><p style="margin-top:12px">Rua Coronel Manoel Aires, 31 · Sala 03 · Centro · Exu - PE</p></div>
+      <div><p><a data-wa href="https://wa.me/5587996625961">WhatsApp (87) 9 9662-5961</a></p><p><a href="https://instagram.com/dr.ulissesclinic" target="_blank" rel="noopener">@dr.ulissesclinic</a></p></div>
+    </div>
+    <p class="rod-aviso">Responsável técnico: Dr. Ulisses Rodrigues · CRM-PE 23480. Este site não substitui a consulta médica. Em caso de emergência, procure o pronto-atendimento mais próximo ou ligue 188 (CVV).</p>
+  </div>
+</footer>
+
+<a class="wpp-fixo" id="wpp-fixo" data-wa href="https://wa.me/5587996625961" aria-label="Agendar pelo WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 004.79 1.22c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.03c-.25.69-1.450 1.32-2 1.36-.51.04-1.16.06-1.87-.12-.43-.11-.99-.33-1.7-.64-3-1.3-4.96-4.32-5.11-4.52-.15-.2-1.22-1.62-1.22-3.09s.77-2.19 1.04-2.49c.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.25.6.84 2.07.91 2.22.07.15.12.32.02.52-.1.2-.15.32-.3.5l-.45.52c-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.36 1.46.3.15.47.13.64-.08.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.72.81 2.01.96.3.15.5.22.57.35.07.12.07.72-.18 1.41z"/></svg>
+</a>
+
+<script>
+(function(){
+  var f=document.getElementById('wpp-fixo'),c=document.getElementById('cta-topo');
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(e){f.classList.toggle('on',!e[0].isIntersecting)}).observe(c);
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.1});
+    document.querySelectorAll('.rev').forEach(function(el){io.observe(el)});
+  }else{document.querySelectorAll('.rev').forEach(function(el){el.classList.add('on')});f.classList.add('on')}
+})();
+</script>
+<script>
+/* PB5: link do WhatsApp com rodízio de números e mensagem por origem. <a data-wa="Quero o quarto duplo."> acrescenta esse texto no fim da mensagem. O rastreio (pixel, GTM, conversão) é instalado pelo rastreio.py. */
+(function(){var C={numeros:["5587996625961"],mensagem:"Olá! Vi o site da clínica e quero agendar uma consulta.",google:"Olá! Vim pelo Google e quero agendar uma consulta.",instagram:"Olá! Vim pelo Instagram e quero agendar uma consulta."};
+var q=new URLSearchParams(location.search),s=(q.get('utm_source')||'').toLowerCase(),o='';
+if(q.has('gclid')||q.has('gbraid')||q.has('wbraid')||/google/.test(s))o='google';else if(q.has('fbclid')||/^(ig|fb)$|insta|face|meta/.test(s))o='instagram';
+var i=null;try{if(o)sessionStorage.setItem('pb5_o',o);o=sessionStorage.getItem('pb5_o')||o;i=localStorage.getItem('pb5_wa')}catch(e){}
+if(i===null||!C.numeros[+i]){i=Math.floor(Math.random()*C.numeros.length);try{localStorage.setItem('pb5_wa',i)}catch(e){}}
+document.querySelectorAll('[data-wa]').forEach(function(a){a.href='https://wa.me/'+C.numeros[+i]+'?text='+encodeURIComponent((C[o]||C.mensagem)+(a.dataset.wa?' '+a.dataset.wa:''));a.target='_blank';a.rel='noopener'});})();
+</script>
+</body>
+</html>
